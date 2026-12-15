@@ -213,6 +213,8 @@ Tools focused on understanding and optimizing for AI-driven search features like
 * [SearchAttention](https://www.searchattention.com/) - Tool designed to optimize content specifically for AI Search Engines like Google AI Overview and Perplexity.
 * [Perplexity AI](https://www.perplexity.ai/) - Conversational AI search engine itself, useful for researching how AI answers queries.
 * [Phind](https://www.phind.com/) - AI search engine focused on developers and technical questions, useful for understanding AI responses in technical niches.
+* [SeoByAgents](https://seobyagents.com/) - Research brand visibility in AI answers and compare competitors through an agent-facing MCP, CLI and API; paid data credits required.
+
 
 ## Image & Visual SEO
 
